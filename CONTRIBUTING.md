@@ -24,7 +24,7 @@ It greatly helps if you already have a basic understanding of:
 
 - [Cosmos ecosystem](https://cosmos.network/)
 - [Cosmjs](https://cosmos.github.io/cosmjs/)
-- [`react-query`](https://react-query.tanstack.com/)
+- [`react-query`](https://tanstack.com/query/latest)
 - [`zustand`](https://github.com/pmndrs/zustand)
 - [Keplr Wallet](https://docs.keplr.app)
 
